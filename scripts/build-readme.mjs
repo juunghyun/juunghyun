@@ -24,7 +24,7 @@ const projects = [
     icon: "billion-context.svg",
     tint: ["#22d3ee", "#6366f1"],
     desc: "==Context-compression== plugin for AI coding agents. Month-long sessions in a ==100K window==.",
-    focus: "Upstream circuit breaker recovery",
+    focus: "Circuit breaker recovery · Client abort handling",
   },
   {
     slug: "embabel-agent",
@@ -32,7 +32,15 @@ const projects = [
     icon: "embabel-agent.svg",
     tint: ["#3a62b0", "#d4a84a"],
     desc: "==JVM agent framework== from the ==creator of Spring==. Mixes LLM prompts with code and domain models.",
-    focus: "LLM structured output parsing",
+    focus: "LLM output parsing · Tool loop control flow",
+  },
+  {
+    slug: "pr-agent",
+    repo: "The-PR-Agent/pr-agent",
+    icon: "pr-agent.svg",
+    tint: ["#695ed1", "#34b4a2"],
+    desc: "The original ==open-source PR reviewer==. AI agent that reviews PRs on ==GitHub, GitLab and Bitbucket==.",
+    focus: "Azure OpenAI config · Bitbucket line links",
   },
 ];
 
